@@ -43,8 +43,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/krb5/krb5.git
-        tag: krb5-1.22.1-final
-        commit: 4272fb71b130e50185a7711769a6296a4e562a5d
+        tag: krb5-1.22.3-final
+        commit: f5bee90a501da6c351b3db46c1ae837b033a714c
   - name: openjdk
     buildsystem: simple
     build-commands:
@@ -61,16 +61,7 @@ modules:
         url: https://github.com/openssl/openssl.git
         tag: OpenSSL_1_1_1w
         commit: e04bd3433fd84e1861bf258ea37928d9845e6a86
-  - name: luajit
-    buildsystem: simple
-    build-commands:
-      - make -j $FLATPAK_BUILDER_N_JOBS
-      - make PREFIX=/app install
-    sources:
-      - type: git
-        url: https://github.com/LuaJIT/LuaJIT.git
-        tag: v2.1.ROLLING
-        commit: 2090842410e0ba6f81fad310a77bf5432488249a
+  - shared-modules/luajit/luajit.json
   - name: wine-staging
     buildsystem: simple
     build-commands:
