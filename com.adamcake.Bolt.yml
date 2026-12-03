@@ -100,5 +100,5 @@ modules:
         dest: cef/dist
       - type: git
         url: https://codeberg.org/Adamcake/Bolt
-        tag: 0.25.0
-        commit: 244a40bfe6545966ed1f2db08b270d96af2ca6c0
+        tag: 0.25.1
+        commit: 730844fb53412037fdddb2f077fc69ea5008b10d
